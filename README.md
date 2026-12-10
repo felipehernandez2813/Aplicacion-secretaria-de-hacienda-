@@ -18,7 +18,7 @@ tablero_presupuesto/
 
 ## Opción 1 - Ver la herramienta en línea
 
-**Enlace operativo:** [PENDIENTE - se completa al publicar en Streamlit Cloud]
+**Enlace operativo:** https://ejecucion-presupuesto-bogota-2025.streamlit.app/
 
 Abra el enlace en cualquier navegador. No requiere instalar nada.
 
