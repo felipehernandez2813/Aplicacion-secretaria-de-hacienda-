@@ -76,8 +76,4 @@ nuevas de Python algunas librerías pueden no tener instalador disponible todav�
   "Administración Central"; los textos se muestran sin tildes para unificarlos; porcentajes recalculados
   (uno venía como texto "0%"); 10 registros con todos sus valores en cero se excluyen de rankings y gráficos.
 
-## Publicación en Streamlit Community Cloud (enlace operativo)
 
-1. Suba esta carpeta a un repositorio público de GitHub.
-2. En https://share.streamlit.io inicie sesión con GitHub → **Create app** → elija el repositorio,
-   la rama `main` y el archivo `app.py` → **Deploy**.
